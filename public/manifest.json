@@ -1,0 +1,17 @@
+{
+  "short_name": "Aprova 80",
+  "name": "Aprova 80 - Preparatório",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3407/3407024.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#090d16",
+  "theme_color": "#059669",
+  "display": "standalone",
+  "orientation": "portrait"
+}
